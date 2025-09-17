@@ -1,36 +1,43 @@
+import { useState } from 'react'
+import logoReact from './assets/react.svg'
+import logoVite from '/vite.svg'
 import './App.css'
 
-function App() {
+function MyLayout() {
+
   return (
-    <div className="container">
+    <>
+      <div className="mainWrapper">
+        <header className="topHeader">
+          <div className="topHeaderInner">
+            <div className="headerBoxOne"></div>
+            <div className="headerBoxTwoContainer">
+              <div className="headerBoxTwo"></div>
+              <div className="headerBoxTwo"></div>
+            </div>
+            <div className="headerBoxOne"></div>
+          </div>
+        </header>
 
-      <div className="section top">
-        <div className="box peach" />
-        <div className="box nested-red">
-          <div className="half pink" />
-          <div className="half pink" />
-        </div>
-        <div className="box peach" />
+        <main className="mainContentWrapper">
+          <div className="mainContentBox"></div>
+          <div className="sidebarWrapper">
+            <div className="sidebarBox"></div>
+            <div className="sidebarBox"></div>
+          </div>
+        </main>
+
+        <footer className="bottomFooter">
+          <div className="bottomFooterInner">
+            <div className="footerBoxOne"></div>
+            <div className="footerBoxTwo"></div>
+            <div className="footerBoxTwo"></div>
+            <div className="footerBoxOne"></div>
+          </div>
+        </footer>
       </div>
-
-
-      <div className="section middle">
-        <div className="box large pink" />
-        <div className="stacked">
-          <div className="box pink" />
-          <div className="box pink" />
-        </div>
-      </div>
-
-
-      <div className="section bottom">
-        <div className="box purple" />
-        <div className="box peach" />
-        <div className="box peach" />
-        <div className="box purple" />
-      </div>
-    </div>
+    </>
   )
 }
 
-export default App
+export default MyLayout
