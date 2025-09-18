@@ -47,7 +47,13 @@
   width: 40px;
   background-color: #fac0cb;
   border: 6px solid #f40005;
-  flex: 1;  
+  flex: 1;
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  font-size: 30px;
+  font-weight: bold;
+  color: white; 
 }
 
 .mainContentWrapper {
@@ -83,6 +89,7 @@
   border: 6px solid blue;
   background-color: #b3c6ff;
   padding: 5px;
+  
 }
 
 .bottomFooterInner {
@@ -107,4 +114,11 @@
   border: 6px solid #f78072;
   height: 80px;
   flex: 1 1 120px;
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  font-size:50px;
+  font-weight: bold;
+  color: white;
+  
 }
